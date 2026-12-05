@@ -1,0 +1,17 @@
+:root { --walnut:#2a1c12; --deep:#150d08; --brass:#c9a15c; --cream:#f2e8d4; --paper:#efe6cf; --ink:#2b2118; --amber:#ffb547; }
+* { box-sizing: border-box; }
+body { margin:0; background: radial-gradient(circle at 50% 0, #3a2617, var(--deep) 70%); color: var(--cream);
+       font: 17px/1.55 "Avenir Next", "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 28px 18px 48px; }
+header { display:flex; flex-wrap:wrap; align-items:baseline; gap:10px 18px; border-bottom: 2px solid var(--brass); padding-bottom: 14px; margin-bottom: 22px; }
+.brand { font: 700 30px/1 "Futura", "DIN Condensed", sans-serif; letter-spacing: .04em; color: var(--amber); text-transform: uppercase; }
+.tag { color: var(--brass); font-size: 13px; letter-spacing: .18em; text-transform: uppercase; }
+nav { margin-left:auto; display:flex; gap:14px; font-size:15px; }
+a { color: var(--amber); }
+.slip { background: var(--paper); color: var(--ink); border-radius: 3px; padding: 18px 20px; margin: 0 0 16px;
+        box-shadow: 0 6px 14px rgba(0,0,0,.45); font-family: "Courier New", monospace; }
+.slip h1, .slip h2 { font-family: "Futura", sans-serif; margin: 0 0 8px; color: #3b2a1a; }
+.slip h1 { font-size: 26px; } .slip h2 { font-size: 19px; }
+.slip p, .slip li { font-size: 15.5px; margin: 6px 0; }
+.slip a { color: #8a3b12; }
+footer { color: var(--brass); font-size: 13px; text-align:center; margin-top: 28px; }
